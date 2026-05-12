@@ -1,0 +1,149 @@
+body{
+    margin:0px;
+    font-family:'Courier New', Courier, monospace;
+    background: linear-gradient(135deg,#b35959e4,#b0c97d);
+    color: #ffffff;
+}
+.container{
+    max-width: 400px;
+    margin:100px auto;
+    padding: 30px;
+    background: rgb(183, 200, 231);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgb(0,0,0,0.6)
+}
+
+.container input{
+    width:100%;
+    padding: 12px;
+    margin:10px 0;
+    border-radius: 8px;
+    border: none;
+    background: #2a2a3a;
+    color:white;
+    outline: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.container input:focus{
+    box-shadow: 0 0 8px #00f5ff;
+}
+.container p{
+    background-color: chocolate;
+    color: #00f5ff;
+}
+.container button{
+    width:100%;
+    padding: 12px;
+    margin-top: 10px;
+    border:none;
+    border-radius: 8px;
+    background: linear-gradient(90deg,#00f5ff,#ff00c8);
+    color: white;
+    font-weight: bold;
+    cursor:pointer;
+    transition: 0.3s;
+
+}
+.container button:hover{
+    transform:scale(1.05);
+    box-shadow: 0 0 15px #ff00c8;
+}
+.center{
+    text-align: center;
+    margin-top:10px;
+    color:#ccc
+}
+.title{
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg ,#00f5ff,#ff00c8);
+    color: blue;
+}
+.subtitle{
+    text-align: center;
+    font-size: 14px;
+    color:rgb(187, 255, 0);
+    margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.search-box input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a3a;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 10px #00f5ff;
+}
+
+
+.job-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.job-container h3{
+  color: chocolate;
+}
+
+
+.job-card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.job-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #00f5ff;
+}
+
+
+.job-card h2 {
+  color: #00f5ff;
+}
+
+
+.salary {
+  color: #ff00c8;
+  font-weight: bold;
+}
+.apply_btn{
+  background-color: #007bff;
+  color:white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+
+}
+.apply_btn:hover{
+  background-color: #ff00c8;
+}
+.apply_btn:active{
+  background-color: crimson;
+}
+
+
+
